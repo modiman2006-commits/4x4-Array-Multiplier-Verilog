@@ -1,0 +1,41 @@
+module multiplier_4x4(
+    input [3:0]A,B,
+    output [7:0]P
+);
+wire pp00,pp10,pp20,pp30;
+wire pp01,pp11,pp21,pp31;
+wire pp02,pp12,pp22,pp32;
+wire pp03,pp13,pp23,pp33;
+wire s0,s1,s2,s3,s4,s5;
+wire c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10;
+assign pp00=A[0]&B[0];
+assign pp10=A[1]&B[0];
+assign pp20=A[2]&B[0];
+assign pp30=A[3]&B[0];
+assign pp01=A[0]&B[1];
+assign pp11=A[1]&B[1];
+assign pp21=A[2]&B[1];
+assign pp31=A[3]&B[1];
+assign pp02=A[0]&B[2];
+assign pp12=A[1]&B[2];
+assign pp22=A[2]&B[2];
+assign pp32=A[3]&B[2];
+assign pp03=A[0]&B[3];
+assign pp13=A[1]&B[3];
+assign pp23=A[2]&B[3];
+assign pp33=A[3]&B[3];
+
+assign P[0]=pp00;
+half_adder H1(pp01,pp10,P[1],c0);
+full_adder F1(pp02,pp11,c0,s0,c1);
+half_adder H2(pp20,s0,P[2],c2);
+full_adder F2(pp30,pp21,c1,s1,c3);
+full_adder F3(pp12,s1,c2,s2,c4);
+half_adder H3(pp03,s2,P[3],c5);
+full_adder F4(pp31,c3,c4,s3,c6);
+full_adder F5(pp22,s3,c5,s4,c7);
+half_adder H4(pp13,s4,P[4],c8);
+full_adder F6(pp32,c6,c7,s5,c9);
+full_adder F7(pp23,s5,c8,P[5],c10);
+full_adder F8(pp33,c9,c10,P[6],P[7]);
+endmodule

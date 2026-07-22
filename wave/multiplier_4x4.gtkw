@@ -1,0 +1,26 @@
+[*]
+[*] GTKWave Analyzer v3.3.100 (w)1999-2019 BSI
+[*] Wed Jul 22 06:00:21 2026
+[*]
+[dumpfile] "C:\Users\modim\Documents\verilog\4×4_Array_Multiplier\wave\sim\multiplier_4x4.vcd"
+[savefile] "C:\Users\modim\Documents\verilog\4×4_Array_Multiplier\wave\multiplier_4x4.gtkw"
+[timestart] 0
+[size] 1536 793
+[pos] -139 -139
+*-18.691971 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[sst_width] 197
+[signals_width] 78
+[sst_expanded] 1
+[sst_vpaned_height] 221
+@22
+tb_multiplier_4x4.A[3:0]
+@420
+tb_multiplier_4x4.i
+@22
+tb_multiplier_4x4.B[3:0]
+@420
+tb_multiplier_4x4.j
+@23
+tb_multiplier_4x4.P[7:0]
+[pattern_trace] 1
+[pattern_trace] 0
